@@ -8,5 +8,13 @@ Qtd: 5 (contendo 100 unidades cada)
 
 <img width="400" height="566" alt="image" src="https://github.com/user-attachments/assets/298f639b-acbe-4382-8b93-c55005fc3e84" />
 
+## Nota fiscal - Palito de Madeira
+Qtd: 5 (contendo 100 unidades cada)
+<img width="414" height="576" alt="image" src="https://github.com/user-attachments/assets/e384445e-dee9-4f2c-8dd6-9f09861c6889" />
+
+
+
+
 ## Total Disponível do Orçamento
-R$ 40,61
+R$ 3,12
+
