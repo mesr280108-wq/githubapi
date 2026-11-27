@@ -10,6 +10,7 @@ Qtd: 5 (contendo 100 unidades cada)
 
 ## Nota fiscal - Palito de Madeira
 Qtd: 5 (contendo 100 unidades cada)
+
 <img width="414" height="576" alt="image" src="https://github.com/user-attachments/assets/e384445e-dee9-4f2c-8dd6-9f09861c6889" />
 
 
