@@ -96,6 +96,23 @@ A proposta é desenvolver uma solução que permita:
 | Revisão e preparação da apresentação                     | Todos                      | 24/09  | 24/09 |
 
 
+## CRONOGRAMA FINAL — FEIRA DE SOLUÇÕES
+
+
+| Tarefas | Colaborador | Início | Fim |
+|:---|:---|:---:|:---:|
+| Conferência das pendências finais do projeto |  Todos | 29/11 | 29/11 |
+| Conferência do protótipo e acabamento | Todos | 29/11 | 29/11 |
+| Organização das fotos e registros do projeto | Maria Eduarda + João Pedro | 29/11 | 30/11 |
+| Conferência dos resultados dos testes | Heitor + Julia | 29/11 | 30/11 |
+| Conferência da lista de materiais e custos finais | João Pedro | 30/11 | 30/11 |
+| Revisão da documentação no GitHub | Maria Eduarda | 30/11 | 01/12 |
+| Elaboração dos slides da apresentação | Rosario | 01/12 | 02/12 |
+| Organização dos resultados e dados técnicos |Maria Eduarda | 01/12 | 02/12 |
+| Envio do Relatório| Maria Eduarda| 27/11| 29/11| 
+| Apresentação na Feira de Soluções | Todos | 03/12 | 03/12 |
+
+
   
 # Registro das Sprints
 
@@ -103,7 +120,7 @@ A proposta é desenvolver uma solução que permita:
 |-------------------|------------|----------|-----------|
 | Etapa 01                | 04/09/2026  | Feito    | [Etapa 1](Etapa-1-Conceber)  |
 | Etapa 02                | 25/09/2026  | Feito    | [Etapa_2](Etapa-2-Projetar)  |
-| Etapa 03                | 30/10/2026  | A fazer  | [Etapa_3](MVP/sp3.md)  |
-| Etapa 04                |  23/11/2026 | A fazer  | [MVP](MVP/sp3.md)  |
-| Feira de Soluções       | 03/12/2026  | A fazer  | [MVP](#)  |
+| Etapa 03                | 30/10/2026  | Feito  | [Etapa_3](Etapa-3-Implementar)  |
+| Etapa 04                |  23/11/2026 | Feito  |   |
+| Feira de Soluções       | 03/12/2026  | A Fazer  |   |
 
