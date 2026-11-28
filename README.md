@@ -122,5 +122,5 @@ A proposta é desenvolver uma solução que permita:
 | Etapa 02                | 25/09/2026  | Feito    | [Etapa_2](Etapa-2-Projetar)  |
 | Etapa 03                | 30/10/2026  | Feito  | [Etapa_3](Etapa-3-Implementar)  |
 | Etapa 04                |  23/11/2026 | Feito  |   |
-| Feira de Soluções       | 03/12/2026  | A Fazer  |   |
+| Feira de Soluções       | 03/12/2026  | A Fazer  | [Relatório final](Docs/Relatório.pdf)  |
 
