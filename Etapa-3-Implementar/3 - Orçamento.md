@@ -1,5 +1,5 @@
 # Orçamento
-Disponível para a compra de materiais : R$100,00 reais
+Disponível para a compra de materiais: R$100,00 reais
 
 ## Cola para Madeira
 Qtd: 1 (250g)
