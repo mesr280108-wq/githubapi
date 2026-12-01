@@ -1,61 +1,91 @@
 
+## Guia Prático do Processo de Fabricação
 
-## Guia prático do processo de fabricação
+### 1. Montagem das treliças-base
 
-O processo de fabricação se deu início com a colagem das treliças-base, formadas por 3 palitos, colados em cada extremidade com menos de uma grama de cola por junta, formando cada uma das 14 treliças principais. 
+O processo de fabricação foi iniciado pela montagem das treliças-base, constituídas por três palitos de madeira unidos longitudinalmente por meio de adesivo específico para madeira. As extremidades foram fixadas com aplicação de menos de 1 g de cola por junta, formando os elementos estruturais que compõem as 14 treliças principais da ponte.
+
+Durante a colagem, foi aplicada pressão sobre as superfícies de contato, utilizando grampos, com o objetivo de favorecer a aderência entre os componentes e manter o alinhamento durante a fixação.
 
 <img width="220" height="326" alt="image" src="https://github.com/user-attachments/assets/dbffb493-fb21-4c1a-81eb-8943ad4e7b46" />
 
-###### Imagem: treliças sendo coladas e pressionadas em contato e processo padrão de montagem
-#
-Em sequência, cada treliça foi reforçada com mais dois palitos em cada um dos palitos-base, formando uma camada reforçada em cada uma das hastes. 
+###### Imagem: montagem das treliças-base e procedimento de colagem dos elementos estruturais.
+
+### 2. Reforço dos elementos estruturais
+
+Após a montagem inicial, cada treliça recebeu dois palitos adicionais sobre cada um dos três palitos-base, formando uma composição laminada com reforço nas hastes estruturais.
+
+A aplicação das camadas adicionais teve como finalidade aumentar a seção transversal dos elementos, proporcionando maior rigidez e melhor distribuição dos esforços ao longo das treliças. Durante essa etapa, as peças foram novamente submetidas à pressão por meio de grampos, garantindo o contato entre as superfícies coladas.
 
 <img width="200" height="370" alt="image" src="https://github.com/user-attachments/assets/37bc98c4-ad25-404a-be03-62f5f67a822c" />
 
-###### Imagem: reforço das treliças sendo coladas e pressionadas em contato 
-#
-Após isso, as treliças foram unidas em suas bases por palitos intercalados, onde o centro do palito de ligação estivesse alinhado com o encontro das duas treliças a serem conectadas, e suas extremidades alinhadas com o centro do palito de base das treliças. O processo foi repetido em ambos os lados da treliça, interno e externo (em relação à passarela e à área exposta).
+###### Imagem: aplicação das camadas de reforço e fixação dos componentes por pressão.
 
-Em complemento da união das treliças, na extremidade superior os palitos de ligação também alinhavam seus meios, sendo ligados nas extremidades por calços de pequenos pedaços de madeira. 
+### 3. União e integração das treliças
 
-Tanto na região superior, quanto na inferior, foram usados palitos para acabamento e facilitação da inserção da passarela, como demonstra a imagem.
+Na etapa seguinte, foi realizada a união das treliças por meio de palitos de ligação dispostos de maneira intercalada em suas regiões inferiores. O posicionamento foi definido de modo que o centro de cada palito de ligação coincidisse com a região de encontro entre duas treliças, enquanto suas extremidades permanecessem alinhadas aos centros dos palitos-base.
+
+Esse procedimento foi reproduzido nas faces interna e externa da estrutura, considerando como referência a região da passarela e a face exposta da ponte.
+
+Na região superior, a conexão entre as treliças também foi executada por meio de palitos de ligação centralizados nos pontos de encontro. Nas extremidades, foram utilizados pequenos segmentos de madeira como calços, auxiliando no posicionamento e na fixação dos elementos.
+
+Adicionalmente, foram incorporados palitos de acabamento nas regiões superior e inferior da estrutura. Esses componentes contribuíram para a finalização das conexões e para a criação das superfícies de apoio necessárias à posterior instalação da passarela.
 
 <img width="199" height="369" alt="image" src="https://github.com/user-attachments/assets/f4fafff3-c6f4-40b5-8d02-194c23e97692" />
 
-###### Imagem: treliças sendo unidas e pressionadas em contato 
-#
-Como última etapa, a passarela foi construída diretamente entre as treliças, usando os palitos de acabamento como superfície de colagem. Intercalando em 3 camadas horizontais e verticais alternadas. Foram respeitados 3 vãos necessários para o encaixe dos pesos de ensaio, sendo o vão central formado por corte nos palitos, e os vãos extremos por desvio dos palitos da passarela. A passarela foi pressionada por madeiras longas, que alcançavam toda sua extensão, diferenciando do modo de pressão dos processos anteriores, feitos por grampos. 
+###### Imagem: integração das treliças e posicionamento dos elementos de ligação.
 
-<img width="224" height="387" alt="image" src="https://github.com/user-attachments/assets/9eb4ea14-0cf8-4766-a015-cbde8fce9ff7" />
-<img width="200" height="433" alt="image" src="https://github.com/user-attachments/assets/4b743a6a-f007-47f5-9ee8-bcbc0cd3c182" />
+### 4. Fabricação e instalação da passarela
 
-###### Imagens: exemplo de padrão da disposição dos palitos na montagem da passarela e método de pressão aplicados para colagem 
+A passarela foi construída diretamente entre as treliças já integradas, utilizando os palitos de acabamento como superfícies de apoio e colagem.
 
-#
-## Análises feitas durante a investigação da montagem
+Sua composição foi realizada em três camadas, com disposição alternada entre as orientações horizontal e vertical dos palitos. Esse arranjo teve como objetivo promover a integração entre as camadas e proporcionar maior continuidade à superfície da passarela.
 
-A análise de processo de fabricação foi feita com base nos desenhos elaborados em CAD (CATIA V5), comparando a viabilidade da montagem considerando as divergências em superfícies de contato entre o software e a prática. As principais análises foram feitas nas juntas das treliças e passarelas, já que, dentro do projeto, não está prevista a fundição dos componentes da ponte. 
+Durante a montagem, foram preservados três vãos específicos para permitir o posicionamento dos pesos utilizados posteriormente no ensaio de carga. O vão central foi obtido por meio de cortes nos palitos, enquanto os dois vãos extremos foram configurados pelo desvio de determinados elementos da passarela.
 
+Para a fixação dessa etapa, foram utilizadas peças de madeira alongadas, posicionadas ao longo da extensão da passarela para distribuir a pressão sobre a superfície colada. Esse método diferiu das etapas anteriores, nas quais a pressão de fixação foi aplicada predominantemente por meio de grampos.
 
+<img width="224" height="387" alt="image" src="https://github.com/user-attachments/assets/9eb4ea14-0cf8-4766-a015-cbde8fce9ff7" />  <img width="200" height="433" alt="image" src="https://github.com/user-attachments/assets/4b743a6a-f007-47f5-9ee8-bcbc0cd3c182" />
 
-Os principais aspectos discutidos durante essa etapa do projeto foram as juntas das treliças em suas respectivas bases. Consideram-se duas hipóteses: 
+###### Imagens: disposição alternada dos palitos na passarela e método de aplicação de pressão durante a colagem.
 
-- Junta escalonada¹: as treliças criam um sistema de sobreposição e intertravamento na base, onde os palitos são dispostos lado a lado e sobrepostos de maneira intercalada, garantindo rigidez e resistência à tração e flexão ao longo de todo o comprimento da estrutura.
+---
+
+## Análises Realizadas Durante a Investigação do Processo de Fabricação
+
+A análise do processo de fabricação foi conduzida com base nos modelos tridimensionais desenvolvidos em CAD, utilizando o software CATIA V5. O objetivo foi avaliar a viabilidade construtiva do projeto, identificando possíveis divergências entre a geometria representada digitalmente e as condições reais de montagem.
+
+A investigação concentrou-se principalmente nas regiões de união das treliças e de integração com a passarela, considerando as limitações geométricas e de contato entre os componentes de madeira. Como os elementos estruturais seriam produzidos individualmente e posteriormente unidos por adesivo, tornou-se necessário avaliar diferentes configurações de juntas e sobreposições.
+
+### 1. Análise de juntas escalonadas
+
+A primeira configuração estudada foi a junta escalonada, caracterizada pela disposição intercalada e sobreposta dos palitos na região de conexão das treliças.
+
+Nesse arranjo, os elementos são posicionados de maneira alternada, de modo que as extremidades de diferentes palitos não coincidam em uma mesma seção transversal. Essa configuração busca ampliar a continuidade entre as camadas e distribuir os esforços ao longo da região de união, reduzindo a concentração de descontinuidades em um único ponto estrutural.
 
 <img width="179,2" height="239" alt="image" src="https://github.com/user-attachments/assets/ec8aed6f-71ef-420b-8bd2-87de2546005a" />     <img width="179,2" height="239" alt="image" src="https://github.com/user-attachments/assets/e4a67b5f-bf1a-4b84-bb9f-e94941e1772f" />
 
 ###### Imagem: exemplo das treliças com juntas escalonadas
 
-##
 
-- Junta intertravada²: o centro de cada treliça é o ponto de encontro de dois palitos que, em suas prórias extremidades, encontram a ponta do palito seguinte, coincidindo a junta das treliças com o centro do palito conectivo, preservando a solidarização das camadas e a rugudez nos nós estruturais das treliças.
+### 2. Análise de juntas intertravadas
 
-   <img width="179,2" height="239" alt="image" src="https://github.com/user-attachments/assets/a1e37c21-a6da-44c2-bf20-be8518500a58" />
+A segunda configuração investigada foi a junta intertravada, na qual os pontos de encontro entre as treliças são posicionados de forma coincidente com a região central dos palitos de ligação.
+
+Nesse modelo, as extremidades dos elementos estruturais se encontram nas proximidades do centro dos componentes conectivos, promovendo a sobreposição das camadas e a integração geométrica dos nós estruturais.
+
+Essa disposição busca melhorar a continuidade das conexões e favorecer a distribuição dos esforços nas regiões de união.
+
+ <img width="179,2" height="239" alt="image" src="https://github.com/user-attachments/assets/a1e37c21-a6da-44c2-bf20-be8518500a58" />
 
 ###### Imagem: exemplo das treliças com juntas intertravadas
 
-#
+### 3. Padronização do processo de montagem
 
-Essas análises permitem que seja desenvolvido um padrão de montagem da estrutura, permitindo que, tendo em mão os projetos, qualquer construtor possa reproduzir, retomar ou praticar a engenharia reversa. Isso é possível através de um processo de montagem padronizado, permitindo criar uma linha de produção desde a montagem das treliças, até a disposição da passarela da ponte. 
+As análises realizadas permitiram estabelecer referências para a padronização do processo de fabricação, especialmente quanto ao posicionamento dos palitos, à configuração das juntas e à sequência de integração dos componentes.
+
+A definição de um padrão de montagem possibilita maior repetibilidade dos procedimentos, reduz a ocorrência de divergências geométricas e facilita a reprodução do protótipo a partir dos desenhos técnicos desenvolvidos.
+
+Dessa maneira, a documentação do processo estabelece uma referência para futuras montagens, permitindo que diferentes construtores executem as etapas de fabricação seguindo os mesmos critérios de posicionamento, união e integração estrutural.
 
 
