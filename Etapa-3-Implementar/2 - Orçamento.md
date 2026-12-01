@@ -17,5 +17,5 @@ Qtd: 5 (contendo 100 unidades cada)
 
 
 ## Total Disponível do Orçamento
-R$ 3,12
+R$ 3,09
 
