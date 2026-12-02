@@ -15,7 +15,7 @@ Valor dos 5 pacotes - 37,49
 ## Palito de Madeira
 Qtd: 5 (contendo 100 unidades cada)
 
-valor dos 5 pacotes - 37,52
+Valor dos 5 pacotes - 37,52
 
 
 
